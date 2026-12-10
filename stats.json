@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T17:40:04.965801Z",
+  "updated_at": "2026-12-10T19:17:03.765992Z",
   "databases": {
     "all": {
       "name": "All",
-      "total": 71,
+      "total": 72,
       "years": {
         "2009": 1,
         "2018": 1,
@@ -13,7 +13,7 @@
         "2022": 4,
         "2023": 8,
         "2024": 7,
-        "2025": 9,
+        "2025": 10,
         "2026": 34
       },
       "year_stats": {
@@ -66,7 +66,7 @@
           "months": {}
         },
         "2025": {
-          "total": 9,
+          "total": 10,
           "active_months": 0,
           "average_per_active_month": 0,
           "months": {}
@@ -85,14 +85,14 @@
       },
       "created_year_stats": {
         "2026": {
-          "total": 71,
+          "total": 72,
           "active_months": 4,
-          "average_per_active_month": 17.75,
+          "average_per_active_month": 18.0,
           "months": {
             "9": 23,
             "10": 19,
             "11": 22,
-            "12": 7
+            "12": 8
           }
         }
       },
@@ -144,7 +144,8 @@
         "2026-12-02": 1,
         "2026-12-06": 2,
         "2026-12-07": 1,
-        "2026-12-08": 2
+        "2026-12-08": 2,
+        "2026-12-09": 1
       },
       "ratings": {
         "distribution": {
@@ -154,23 +155,23 @@
           "-2": 3,
           "-1": 5,
           "1": 5,
-          "2": 9,
+          "2": 10,
           "3": 12,
           "4": 23,
           "5": 6
         },
-        "rated_total": 71,
+        "rated_total": 72,
         "average": 2.01
       },
       "release_age": {
-        "average": 12.63,
+        "average": 12.67,
         "average_release_year": 2011.6,
-        "entries_with_data": 71,
-        "release_year_entries_with_data": 71
+        "entries_with_data": 72,
+        "release_year_entries_with_data": 72
       },
       "breakdown": {
         "video_games": 26,
-        "games": 8,
+        "games": 9,
         "reads": 5,
         "multimedia": 27,
         "music": 5
@@ -301,12 +302,12 @@
     },
     "games": {
       "name": "Games",
-      "total": 8,
+      "total": 9,
       "years": {
         "2009": 1,
         "2023": 1,
         "2024": 1,
-        "2025": 2,
+        "2025": 3,
         "2026": 3
       },
       "year_stats": {
@@ -329,7 +330,7 @@
           "months": {}
         },
         "2025": {
-          "total": 2,
+          "total": 3,
           "active_months": 0,
           "average_per_active_month": 0,
           "months": {}
@@ -346,13 +347,13 @@
       },
       "created_year_stats": {
         "2026": {
-          "total": 8,
+          "total": 9,
           "active_months": 3,
-          "average_per_active_month": 2.67,
+          "average_per_active_month": 3.0,
           "months": {
             "9": 2,
             "11": 4,
-            "12": 2
+            "12": 3
           }
         }
       },
@@ -364,7 +365,8 @@
         "2026-11-22": 1,
         "2026-11-26": 1,
         "2026-12-01": 1,
-        "2026-12-07": 1
+        "2026-12-07": 1,
+        "2026-12-09": 1
       },
       "ratings": {
         "distribution": {
@@ -374,19 +376,19 @@
           "-2": 0,
           "-1": 1,
           "1": 1,
-          "2": 1,
+          "2": 2,
           "3": 2,
           "4": 3,
           "5": 0
         },
-        "rated_total": 8,
-        "average": 2.5
+        "rated_total": 9,
+        "average": 2.44
       },
       "release_age": {
-        "average": 13.75,
-        "average_release_year": 2009.2,
-        "entries_with_data": 8,
-        "release_year_entries_with_data": 8
+        "average": 13.89,
+        "average_release_year": 2009.3,
+        "entries_with_data": 9,
+        "release_year_entries_with_data": 9
       }
     },
     "reads": {
