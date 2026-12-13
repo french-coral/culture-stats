@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T19:19:17.201371Z",
+  "updated_at": "2026-12-13T18:51:47.514142Z",
   "databases": {
     "all": {
       "name": "All",
-      "total": 74,
+      "total": 75,
       "years": {
         "2009": 1,
         "2018": 1,
@@ -85,14 +85,14 @@
       },
       "created_year_stats": {
         "2026": {
-          "total": 74,
+          "total": 75,
           "active_months": 4,
-          "average_per_active_month": 18.5,
+          "average_per_active_month": 18.75,
           "months": {
             "9": 23,
             "10": 19,
             "11": 22,
-            "12": 10
+            "12": 11
           }
         }
       },
@@ -147,7 +147,8 @@
         "2026-12-08": 2,
         "2026-12-09": 1,
         "2026-12-10": 1,
-        "2026-12-11": 1
+        "2026-12-11": 1,
+        "2026-12-12": 1
       },
       "ratings": {
         "distribution": {
@@ -175,7 +176,7 @@
         "video_games": 28,
         "games": 9,
         "reads": 5,
-        "multimedia": 27,
+        "multimedia": 28,
         "music": 5
       }
     },
@@ -482,7 +483,7 @@
     },
     "multimedia": {
       "name": "Multimedia",
-      "total": 27,
+      "total": 28,
       "years": {
         "2022": 1,
         "2025": 2,
@@ -515,14 +516,14 @@
       },
       "created_year_stats": {
         "2026": {
-          "total": 27,
+          "total": 28,
           "active_months": 4,
-          "average_per_active_month": 6.75,
+          "average_per_active_month": 7.0,
           "months": {
             "9": 6,
             "10": 9,
             "11": 8,
-            "12": 4
+            "12": 5
           }
         }
       },
@@ -551,7 +552,8 @@
         "2026-11-23": 1,
         "2026-11-29": 1,
         "2026-12-06": 2,
-        "2026-12-08": 2
+        "2026-12-08": 2,
+        "2026-12-12": 1
       },
       "ratings": {
         "distribution": {
