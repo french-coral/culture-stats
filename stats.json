@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:56:53.466484Z",
+  "updated_at": "2026-12-21T11:33:31.118857Z",
   "databases": {
     "all": {
       "name": "All",
@@ -10,7 +10,7 @@
         "2019": 1,
         "2020": 2,
         "2021": 4,
-        "2022": 4,
+        "2022": 5,
         "2023": 8,
         "2024": 7,
         "2025": 10,
@@ -48,7 +48,7 @@
           "months": {}
         },
         "2022": {
-          "total": 4,
+          "total": 5,
           "active_months": 0,
           "average_per_active_month": 0,
           "months": {}
@@ -155,7 +155,7 @@
       "ratings": {
         "distribution": {
           "-5": 0,
-          "-4": 3,
+          "-4": 4,
           "-3": 5,
           "-2": 3,
           "-1": 5,
@@ -165,14 +165,14 @@
           "4": 23,
           "5": 6
         },
-        "rated_total": 72,
-        "average": 2.03
+        "rated_total": 73,
+        "average": 1.95
       },
       "release_age": {
-        "average": 12.67,
-        "average_release_year": 2011.6,
-        "entries_with_data": 72,
-        "release_year_entries_with_data": 72
+        "average": 12.5,
+        "average_release_year": 2011.7,
+        "entries_with_data": 73,
+        "release_year_entries_with_data": 73
       },
       "breakdown": {
         "video_games": 28,
@@ -189,7 +189,7 @@
         "2018": 1,
         "2020": 1,
         "2021": 3,
-        "2022": 2,
+        "2022": 3,
         "2023": 5,
         "2024": 4,
         "2025": 5,
@@ -215,7 +215,7 @@
           "months": {}
         },
         "2022": {
-          "total": 2,
+          "total": 3,
           "active_months": 0,
           "average_per_active_month": 0,
           "months": {}
@@ -287,7 +287,7 @@
       "ratings": {
         "distribution": {
           "-5": 0,
-          "-4": 0,
+          "-4": 1,
           "-3": 1,
           "-2": 1,
           "-1": 3,
@@ -297,14 +297,14 @@
           "4": 7,
           "5": 4
         },
-        "rated_total": 26,
-        "average": 2.42
+        "rated_total": 27,
+        "average": 2.19
       },
       "release_age": {
-        "average": 5.38,
-        "average_release_year": 2018.1,
-        "entries_with_data": 26,
-        "release_year_entries_with_data": 26
+        "average": 5.19,
+        "average_release_year": 2018.3,
+        "entries_with_data": 27,
+        "release_year_entries_with_data": 27
       }
     },
     "games": {
